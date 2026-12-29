@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Changbin Li</title>
+    <link rel="icon" href="images/icon.png" type="image/png" />
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Nanum+Myeongjo:wght@400;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <!-- for google search console -->
+    <meta
+      name="google-site-verification"
+      content="hTpYjNcpINZEE5xiuE3Y7GQM4zzDJFB_1GSgvwibBO8"
+    />
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg">
+      <div class="container-fluid nav-con">
+        <a class="navbar-brand">Changbin Li</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a class="nav-link" aria-current="page" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link current" href="papers.html">Papers</a>
+            </li>
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link dropdown-toggle"
+                href="#"
+                role="button"
+                data-bs-toggle="dropdown"
+                aria-expanded="false"
+              >
+                Blog
+              </a>
+              <ul class="dropdown-menu">
+                <li>
+                  <a
+                    class="dropdown-item"
+                    href="https://lichangbin.gitbook.io/paper_notes/"
+                    target="_blank"
+                    >Paper Notes</a
+                  >
+                </li>
+                <li>
+                  <a
+                    class="dropdown-item"
+                    href="https://lichangbin.gitbook.io/studynotes/"
+                    target="_blank"
+                    >Study Notes</a
+                  >
+                </li>
+                <li>
+                  <a
+                    class="dropdown-item"
+                    href="https://lichangbin.gitbook.io/generative-models/"
+                    target="_blank"
+                    >Generative AI</a
+                  >
+                </li>
+              </ul>
+            </li>
+            <li class="nav-item">
+              <button id="modeToggleBtn" class="btn" onclick="modeToggle()">
+                <img id="modeIcon" src="icons/moon-stars.svg" alt="dark mode" />
+              </button>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <div class="container paper-container">
+      <h4 class="mb-4 mt-5 paper-title">Preprint</h4>
+      <table class="table table-borderless paper-table">
+        <tbody>
+          <tr>
+            <td class="col-3 text-end paper-date">preprint, 2024</td>
+            <td class="col-9">
+              <a href="#"
+                >Enhancing Out-of-Distribution Detection: A Sparsity-Based
+                Post-Hoc Method for Multi-Modal Models</a
+              >
+              <p>
+                <u><strong>Changbin Li</strong></u
+                >, Sima Behpour, Xin Li, Thang Doan,Wenbin He, Liang Gou, Feng
+                Chen, Liu Ren.
+              </p>
+            </td>
+          </tr>
+          <tr>
+            <td class="col-3 text-end paper-date">preprint, 2023</td>
+            <td class="col-9">
+              <a href="#"
+                >EarlyMix: Mixup-based Efficient OOD Detection using Early-exit
+                Networks</a
+              >
+              <p>
+                Mirazul Haque*, <u><strong>Changbin Li</strong></u
+                >*, Truong Quang Pham,Wei Yang, Feng Chen. (* equal
+                contribution)
+              </p>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+      <h4 class="mb-4 paper-title">Conference</h4>
+      <table class="table table-borderless paper-table">
+        <tbody>
+          <tr>
+            <td class="col-3 text-end paper-date">EMNLP, 2024</td>
+            <td class="col-9">
+              <a
+                href="https://arxiv.org/pdf/2406.17274"
+                target="_blank"
+                >Can We Trust the Performance Evaluation of Uncertainty Estimation Methods in Text Summarization?
+              </a>
+              <p class="name-list" style="margin-bottom: -0.05rem">
+                Jianfeng He, Runing Yang, Linlin Yu, <u><strong>Changbin Li</strong></u>, Ruoxi Jia, Feng Chen, Ming Jin, Chang-Tien Lu.
+              </p>
+            </td>
+          </tr>
+          <tr>
+            <td class="col-3 text-end paper-date">ICLR, 2024</td>
+            <td class="col-9">
+              <a
+                href="https://openreview.net/forum?id=A7t7z6g6tM"
+                target="_blank"
+                >Hyper Evidential Deep Learning to Quantify Composite
+                Classification Uncertainty.
+              </a>
+              <p class="name-list" style="margin-bottom: -0.05rem">
+                <u><strong>Changbin Li</strong></u
+                >, Kangshuo Li, Yuzhe Ou, Lance Kaplan, Audun Jøsang, Jin-hee
+                Cho, Dong-hyun Jeong and Feng Chen.
+              </p>
+              <a
+                href="https://github.com/Hugo101/HyperEvidentialNN"
+                target="_blank"
+                class="showcase_a"
+              >
+                <button
+                  type="button"
+                  class="btn btn-outline-secondary btn-sm"
+                  style="
+                    --bs-btn-padding-y: 0.1rem;
+                    --bs-btn-padding-x: 0.4rem;
+                    --bs-btn-font-size: 0.75rem;
+                  "
+                >
+                  Code
+                </button>
+              </a>
+            </td>
+          </tr>
+          <tr>
+            <td class="col-3 text-end paper-date">ICML, 2022</td>
+            <td class="col-9">
+              <a
+                href="https://proceedings.mlr.press/v162/li22k/li22k.pdf"
+                target="_blank"
+                >PLATINUM: Semi-Supervised Model Agnostic Meta-Learning using
+                Submodular Mutual Information
+              </a>
+              <p style="margin-bottom: -0.05rem">
+                <u><strong>Changbin Li</strong></u
+                >*, Suraj Kothawade*, Feng Chen, Rishabh Iyer. (* equal
+                contribution)
+              </p>
+              <a
+                href="https://github.com/Hugo101/PLATINUM"
+                target="_blank"
+                class="showcase_a"
+              >
+                <button
+                  type="button"
+                  class="btn btn-outline-secondary btn-sm"
+                  style="
+                    --bs-btn-padding-y: 0.1rem;
+                    --bs-btn-padding-x: 0.4rem;
+                    --bs-btn-font-size: 0.75rem;
+                  "
+                >
+                  Code
+                </button>
+              </a>
+              <a
+                href="https://icml.cc/media/icml-2022/Slides/18231.pdf"
+                target="_blank"
+                class="showcase_a"
+              >
+                <button
+                  type="button"
+                  class="btn btn-outline-secondary btn-sm"
+                  style="
+                    --bs-btn-padding-y: 0.1rem;
+                    --bs-btn-padding-x: 0.4rem;
+                    --bs-btn-font-size: 0.75rem;
+                  "
+                >
+                  Slides
+                </button>
+              </a>
+              <a
+                href="https://icml.cc/media/PosterPDFs/ICML%202022/c96e651946818e0787d6296f69549fe1.png?t=1657496249.461876"
+                target="_blank"
+                class="showcase_a"
+              >
+                <button
+                  type="button"
+                  class="btn btn-outline-secondary btn-sm"
+                  style="
+                    --bs-btn-padding-y: 0.1rem;
+                    --bs-btn-padding-x: 0.4rem;
+                    --bs-btn-font-size: 0.75rem;
+                  "
+                >
+                  Poster
+                </button>
+              </a>
+            </td>
+          </tr>
+          <tr>
+            <td class="col-3 text-end paper-date">AAAI, 2022</td>
+            <td class="col-9">
+              <a
+                href="https://ojs.aaai.org/index.php/AAAI/article/view/20678"
+                target="_blank"
+                >A Nested Bi-Level Optimization for Robust Few Shot Learning
+              </a>
+              <p style="margin-bottom: -0.05rem">
+                Krishnateja Killamsetty*, <u><strong>Changbin Li</strong></u
+                >*, Chen Zhao, Rishabh Iyer, Feng Chen. (* equal contribution)
+              </p>
+              <a
+                href="https://github.com/Hugo101/NestedMAML"
+                target="_blank"
+                class="showcase_a"
+              >
+                <button
+                  type="button"
+                  class="btn btn-outline-secondary btn-sm"
+                  style="
+                    --bs-btn-padding-y: 0.1rem;
+                    --bs-btn-padding-x: 0.4rem;
+                    --bs-btn-font-size: 0.75rem;
+                  "
+                >
+                  Code
+                </button>
+              </a>
+              <a
+                href="https://aaai-2022.virtualchair.net/poster_aaai11659"
+                target="_blank"
+                class="showcase_a"
+              >
+                <button
+                  type="button"
+                  class="btn btn-outline-secondary btn-sm"
+                  style="
+                    --bs-btn-padding-y: 0.1rem;
+                    --bs-btn-padding-x: 0.4rem;
+                    --bs-btn-font-size: 0.75rem;
+                  "
+                >
+                  Video
+                </button>
+              </a>
+              <a
+                href="https://github.com/Hugo101/NestedMAML/blob/main/poster_NestedMAML.jpeg"
+                target="_blank"
+                class="showcase_a"
+              >
+                <button
+                  type="button"
+                  class="btn btn-outline-secondary btn-sm"
+                  style="
+                    --bs-btn-padding-y: 0.1rem;
+                    --bs-btn-padding-x: 0.4rem;
+                    --bs-btn-font-size: 0.75rem;
+                  "
+                >
+                  Poster
+                </button>
+              </a>
+            </td>
+          </tr>
+          <tr>
+            <td class="col-3 text-end paper-date">ICKG, 2020</td>
+            <td class="col-9">
+              <a href="https://arxiv.org/pdf/2009.13516.pdf" target="_blank"
+                >Fair Meta-Learning For Few-Shot Classification</a
+              >
+              <p>
+                Chen Zhao, <u><strong>Changbin Li</strong></u
+                >, Jincheng Li, Feng Chen.
+              </p>
+            </td>
+          </tr>
+          <tr>
+            <td class="col-3 text-end paper-date">MSWiM, 2017</td>
+            <td class="col-9">
+              <a
+                href="https://bit.csc.lsu.edu/~msun/publications/mswim-sigconf.pdf"
+                target="_blank"
+                >Inferring Private Demographics of New Users in Recommender
+                Systems
+              </a>
+              <p>
+                Mingxuan Sun, <u><strong>Changbin Li</strong></u
+                >, Hongyuan Zha.
+              </p>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+      <h4 class="mb-4 paper-title">Journal</h4>
+      <table class="table table-borderless paper-table">
+        <tbody>
+          <tr>
+            <td class="col-3 text-end paper-date">
+              Structural Monitoring and Maintenance<br />Vol.6, No.2, 2019
+            </td>
+            <td class="col-9">
+              <a
+                href="https://koreascience.kr/article/JAKO201917970706717.page"
+                target="_blank"
+                >Vibration Based Bridge Scour Evaluation: A Data-Driven Method
+                Using Support Vector Machines
+              </a>
+              <p>
+                Zhiming Zhang, Chao Sun, <u><strong>Changbin Li</strong></u
+                >, Mingxuan Sun.
+              </p>
+            </td>
+          </tr>
+          <tr>
+            <td class="col-3 text-end paper-date">
+              American Journal of Neuroradiology<br />35.6:1150-1156, 2014
+            </td>
+            <td class="col-9">
+              <a
+                href="https://www.ajnr.org/content/ajnr/35/6/1150.full.pdf"
+                target="_blank"
+                >Association Between Resting-State Coactivation in the
+                Parieto-Frontal Network and Intelligence During Late Childhood
+                and Adolescence
+              </a>
+              <p>
+                <u><strong>Changbin Li</strong></u
+                >, Lixia Tian.
+              </p>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+      <h4 class="mb-4 paper-title">Workshop</h4>
+      <table class="table table-borderless paper-table">
+        <tbody>
+          <tr>
+            <td class="col-3 text-end paper-date">KDD, 2023</td>
+            <td class="col-9">
+              <a href="#"
+                >Evaluating Uncertainty Quantification for Birds Eye View
+                Semantic Segmentation</a
+              >
+              <p>
+                Bowen Yang, Linlin Yu, TianhaoWang,
+                <u><strong>Changbin Li</strong></u
+                >, and Feng Chen.
+              </p>
+            </td>
+          </tr>
+          <tr>
+            <td class="col-3 text-end paper-date">NeurIPS, 2021</td>
+            <td class="col-9">
+              <a href="#"
+                >A Nested Bi-Level Optimization for Robust Few Shot Learning</a
+              >
+              <p style="margin-bottom: -0.05rem">
+                Krishnateja Killamsetty*, <u><strong>Changbin Li</strong></u
+                >*, Chen Zhao, Rishabh Iyer, Feng Chen. (* equal contribution)
+              </p>
+              <a
+                href="https://github.com/Hugo101/NestedMAML"
+                target="_blank"
+                class="showcase_a"
+              >
+                <button
+                  type="button"
+                  class="btn btn-outline-secondary btn-sm"
+                  style="
+                    --bs-btn-padding-y: 0.1rem;
+                    --bs-btn-padding-x: 0.4rem;
+                    --bs-btn-font-size: 0.75rem;
+                  "
+                >
+                  Code
+                </button>
+              </a>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- footer -->
+    <div class="container-fluid">
+      <div class="row">
+        <div
+          class="text-center p-3 align-items-center d-flex justify-content-center m-0 p-0"
+          style="background-color: rgba(0, 0, 0, 0.05); width: 100%"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="16"
+            height="16"
+            fill="currentColor"
+            class="bi bi-calendar-check"
+            viewBox="0 0 16 16"
+          >
+            <path
+              d="M10.854 7.146a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708 0l-1.5-1.5a.5.5 0 1 1 .708-.708L7.5 9.793l2.646-2.647a.5.5 0 0 1 .708 0"
+            />
+            <path
+              d="M3.5 0a.5.5 0 0 1 .5.5V1h8V.5a.5.5 0 0 1 1 0V1h1a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2h1V.5a.5.5 0 0 1 .5-.5M1 4v10a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V4z"
+            />
+          </svg>
+          <small style="margin-left: 15px">Last updated on FEB 08 2024</small>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>

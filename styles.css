@@ -1,0 +1,119 @@
+body {
+  font-family: "Nanum Myeongjo", serif;
+  background-color: #efefe8;
+}
+
+.dark-mode {
+  background-color: #50545b;
+  color: #efefe8;
+}
+
+.nav-con {
+  margin-left: 20px;
+  margin-top: 20px;
+}
+.navbar-brand {
+  font-size: 30px;
+}
+
+.current {
+  font-weight: 800;
+}
+
+a {
+  color: #154c79;
+}
+
+.dark-mode a {
+  color: #aad7d9;
+}
+
+.dark-mode .nav-link {
+  color: #ebebdc;
+}
+
+.dark-mode .navbar-brand {
+  color: #ebebdc;
+}
+
+.dark-mode p {
+  color: #efefe8;
+}
+
+.dark-mode .card-body small {
+  color: #9ba4b5 !important;
+}
+
+.profile-img {
+  max-height: 300px;
+}
+
+.links a {
+  display: inline-block;
+  margin-right: 30px;
+  font-weight: 800; /* Adjust the margin as needed */
+}
+
+@media (max-width: 500px) {
+  .logo-img {
+    width: 60px;
+  }
+}
+
+.paper-card {
+  border-color: transparent;
+  --bs-card-bg: rgba(255, 255, 255, 0);
+}
+
+.table td {
+  --bs-table-bg: rgba(255, 255, 255, 0); /* Set transparency */
+}
+
+.paper-date {
+  color: grey !important;
+}
+
+.honor-year {
+  color: grey;
+}
+
+.accordion {
+  --bs-accordion-bg: rgba(255, 255, 255, 0);
+}
+
+.dark-mode .accordion-button {
+  color: #efefe8;
+}
+
+.dark-mode .accordion-body {
+  color: #efefe8;
+}
+
+.accordion-button:not(.collapsed) {
+  color: #607274;
+  background-color: #e5e1da;
+  box-shadow: inset 0 -1px 0 rgb(0 0 0 / 13%);
+}
+
+.dark-mode .accordion-button:not(.collapsed) {
+  color: #394867;
+  background-color: #9ba4b5;
+  box-shadow: inset 0 -1px 0 rgb(0 0 0 / 13%);
+}
+
+.dark-mode .dropdown-menu {
+  background-color: rgb(133, 126, 126);
+}
+
+.dark-mode .btn-sm {
+  color: #c4e1e3;
+  border-color: rgb(215, 200, 181);
+}
+
+.showcase_a {
+  text-decoration: none;
+}
+
+.conf {
+  font-weight: 800;
+}

@@ -1,5 +1,672 @@
----
-layout: default
----
-Hello World hahaha
-The blog
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Changbin Li</title>
+    <link rel="icon" href="images/icon.png" type="image/png" />
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nanum+Myeongjo:wght@400;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg">
+      <div class="container-fluid nav-con">
+        <a class="navbar-brand">Changbin Li</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a class="nav-link current" aria-current="page" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="papers.html">Papers</a>
+            </li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                Blog
+              </a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="https://lichangbin.gitbook.io/paper_notes/" target="_blank">Paper Notes</a></li>
+                <li><a class="dropdown-item" href="https://lichangbin.gitbook.io/studynotes/" target="_blank">Study Notes</a></li>
+                <li><a class="dropdown-item" href="https://lichangbin.gitbook.io/generative-models/" target="_blank">Generative AI</a></li>
+              </ul>
+            </li>
+            <li class="nav-item">
+                <button id="modeToggleBtn" class="btn" onclick="modeToggle()">
+                    <img id="modeIcon" src="icons/moon-stars.svg" alt="dark mode" >
+                </button>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- photo and introduction -->
+    <div class="container-fluid">
+      <div class="row mt-5 mb-5">
+        <div class="col-xxl-1 col-xl-1"></div>
+        <div class="col-xxl-4 col-xl-3 col-lg-4 col-xs-12 text-center text-lg-end">
+          <img
+            src="images/landscape-1.jpg"
+            alt="Changbin Li"
+            class="img-fluid rounded profile-img"
+          />
+        </div>
+        <div class="col-xxl-6 col-xl-7 col-lg-8 col-xs-12">
+            <h3>About Me</h3>
+          <p>
+            👋 Hello! I'm Changbin Li, I obtained my Ph.D. in Computer Science (Intelligent Systems) at the <a href="https://cs.utdallas.edu/" target="_blank">University of Texas at Dallas</a>, where I fortunately worked with Professor 
+            <a href="https://personal.utdallas.edu/~fxc190007/" target="_blank">Feng Chen</a>.
+          </p>
+          <p>
+            🔍 My research focuses on low-resource data-efficient learning, hyperparameter
+            optimization, secure learning, and efficient and robust learning in AI systems.
+            I'm also passionate about generative AI (large language models (LLMs), and diffusion models), Multimodal Foundation Models and probabilistic graphic models.
+          </p>
+          <!-- <p>
+            🎓 Currently pursuing my Ph.D. at the <a href="https://cs.utdallas.edu/" target="_blank">University of Texas at Dallas</a>
+            under <a href="https://personal.utdallas.edu/~fxc190007/" target="_blank">Prof. Feng Chen</a>'s guidance.
+          </p> -->
+          <p>
+            🚀 Now I am on the lookout for a full-time role (Research Scientist/Engineer, Applied Scientist, Post-doc, etc) in 2024.
+          </p>
+          <div class="links">
+            <a href="https://github.com/Hugo101" target="_blank">
+                <img src="icons/github.svg" alt="github" width="26" height="32">
+            </a>
+            <a href="https://www.linkedin.com/in/changbin-li" target="_blank">
+                <img src="icons/linkedin.svg" alt="linkedin" width="26" height="32">
+            </a>
+            
+            <a href="mailto:changbin.li@utdallas.edu" target="_blank">
+                <img src="icons/envelope-arrow-up-fill.svg" alt="email" width="26" height="32">
+            </a>
+            <a href="https://scholar.google.com/citations?user=dtWUP50AAAAJ&hl=en" target="_blank">
+                <img src="icons/google-scholar.svg" alt="Google Scholar" width="26" height="32">
+            </a>
+            <a href="cv/ChangbinLi-CV.pdf" target="_blank">
+                <img src="icons/cv.svg" alt="CV" width="26" height="32">
+            </a>
+          </div>
+          
+        </div>
+      </div>
+    </div>
+
+
+    <!-- papers -->
+    <div class="container-fluid">
+      <div class="row">
+        <div class="col-lg-1"></div>
+        <div class="col-lg-10 col-sm-12">
+          <h3 class="mt-5 mb-4">Selected Publications <a href="papers.html" style="text-decoration: none; font-size: 80%;">(all)</a></h3>
+
+          <div class="card mb-3 paper-card">
+            <div class="row g-0 align-items-center">
+              <div class="col-md-3 col-sm-12 text-center text-md-end">
+                <img src="images/iclr.png" class="img-fluid rounded" alt="iclr" style="max-width: 80%;">
+              </div>
+              <div class="col-md-9 col-sm-12">
+                <div class="card-body">
+                  <h5 class="card-title">
+                    <a href="https://openreview.net/forum?id=A7t7z6g6tM" target="_blank">
+                        Hyper Evidential Deep Learning to Quantify Composite Classification Uncertainty
+                    </a>
+                </h5>
+                  <p class="card-text"><u><b>Changbin Li</b></u>, Kangshuo Li, Yuzhe Ou, Lance Kaplan, Audun Jøsang, Jin-hee Cho, Dong-hyun Jeong and Feng Chen.</p>
+                  <p class="card-text"><small class="text-body-secondary">International Conference on Learning Representations (<span class="conf">ICLR</span>), 2024</small></p>
+                  <a href="https://github.com/Hugo101/HyperEvidentialNN"
+                      target="_blank"                
+                      class="showcase_a"
+                  >
+                    <button
+                      type="button"
+                      class="btn btn-outline-secondary btn-sm"
+                      style="
+                        --bs-btn-padding-y: 0.1rem;
+                        --bs-btn-padding-x: 0.4rem;
+                        --bs-btn-font-size: 0.75rem;
+                      "
+                    >
+                      Code
+                    </button>
+                  </a>
+                  <a href="https://iclr.cc/media/iclr-2024/Slides/19273.pdf"
+                      target="_blank"                
+                      class="showcase_a"
+                  >
+                    <button
+                      type="button"
+                      class="btn btn-outline-secondary btn-sm"
+                      style="
+                        --bs-btn-padding-y: 0.1rem;
+                        --bs-btn-padding-x: 0.4rem;
+                        --bs-btn-font-size: 0.75rem;
+                      "
+                    >
+                      Slides
+                    </button>
+                  </a>
+                  <a href="https://iclr.cc/virtual/2024/poster/19273" 
+                      target="_blank"                
+                      class="showcase_a"
+                  >
+                    <button
+                      type="button"
+                      class="btn btn-outline-secondary btn-sm"
+                      style="
+                        --bs-btn-padding-y: 0.1rem;
+                        --bs-btn-padding-x: 0.4rem;
+                        --bs-btn-font-size: 0.75rem;
+                      "
+                    >
+                      Poster
+                    </button>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card mb-3 paper-card">
+            <div class="row g-0 align-items-center">
+              <div class="col-md-3 col-sm-12 text-center text-md-end">
+                <img src="images/icml.png" class="img-fluid rounded" alt="icml" style="max-width: 80%;">
+              </div>
+              <div class="col-md-9 col-sm-12">
+                <div class="card-body">
+                  <h5 class="card-title"><a href="https://proceedings.mlr.press/v162/li22k/li22k.pdf" target="_blank">PLATINUM: Semi-Supervised Model Agnostic Meta-Learning using Submodular Mutual Information</a> </h5>
+                  <p class="card-text"><u><b>Changbin Li</b></u>*, Suraj Kothawade*, Feng Chen, Rishabh Iyer.</p>
+                  <p class="card-text"><small class="text-body-secondary">International Conference on Machine Learning (<span class="conf">ICML</span>), 2022</small></p>
+                  <a href="https://github.com/Hugo101/PLATINUM"
+                      target="_blank"                
+                      class="showcase_a"
+                  >
+                    <button
+                      type="button"
+                      class="btn btn-outline-secondary btn-sm"
+                      style="
+                        --bs-btn-padding-y: 0.1rem;
+                        --bs-btn-padding-x: 0.4rem;
+                        --bs-btn-font-size: 0.75rem;
+                      "
+                    >
+                      Code
+                    </button>
+                  </a>
+                  <a href="https://icml.cc/media/icml-2022/Slides/18231.pdf"
+                      target="_blank"                
+                      class="showcase_a"
+                  >
+                    <button
+                      type="button"
+                      class="btn btn-outline-secondary btn-sm"
+                      style="
+                        --bs-btn-padding-y: 0.1rem;
+                        --bs-btn-padding-x: 0.4rem;
+                        --bs-btn-font-size: 0.75rem;
+                      "
+                    >
+                      Slides
+                    </button>
+                  </a>
+                  <a href="https://icml.cc/media/PosterPDFs/ICML%202022/c96e651946818e0787d6296f69549fe1.png?t=1657496249.461876" 
+                      target="_blank"                
+                      class="showcase_a"
+                  >
+                    <button
+                      type="button"
+                      class="btn btn-outline-secondary btn-sm"
+                      style="
+                        --bs-btn-padding-y: 0.1rem;
+                        --bs-btn-padding-x: 0.4rem;
+                        --bs-btn-font-size: 0.75rem;
+                      "
+                    >
+                      Poster
+                    </button>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card mb-3 paper-card">
+            <div class="row g-0 align-items-center">
+              <div class="col-md-3 col-sm-12 text-center text-md-end">
+                <img src="images/aaai.png" class="img-fluid rounded" alt="aaai" style="max-width: 80%;">
+              </div>
+              <div class="col-md-9 col-sm-12">
+                <div class="card-body">
+                  <h5 class="card-title"><a href="https://ojs.aaai.org/index.php/AAAI/article/view/20678" target="_blank">A Nested Bi-Level Optimization for Robust Few Shot Learning</a></h5>
+                  <p class="card-text">Krishnateja Killamsetty*, <u><b>Changbin Li</b></u>*, Chen Zhao, Rishabh Iyer, Feng Chen. (* equal contribution)</p>
+                  <p class="card-text"><small class="text-body-secondary">AAAI Conference on Artificial Intelligence (<span class="conf">AAAI</span>), 2022</small></p>
+                  <a href="https://github.com/Hugo101/NestedMAML" 
+                      target="_blank"                
+                      class="showcase_a"
+                  >
+                    <button
+                      type="button"
+                      class="btn btn-outline-secondary btn-sm"
+                      style="
+                        --bs-btn-padding-y: 0.1rem;
+                        --bs-btn-padding-x: 0.4rem;
+                        --bs-btn-font-size: 0.75rem;
+                      "
+                    >
+                      Code
+                    </button>
+                  </a>
+                  <a href="https://aaai-2022.virtualchair.net/poster_aaai11659" 
+                      target="_blank"                
+                      class="showcase_a"
+                  >
+                    <button
+                      type="button"
+                      class="btn btn-outline-secondary btn-sm"
+                      style="
+                        --bs-btn-padding-y: 0.1rem;
+                        --bs-btn-padding-x: 0.4rem;
+                        --bs-btn-font-size: 0.75rem;
+                      "
+                    >
+                      Video
+                    </button>
+                  </a>
+                  <a href="https://github.com/Hugo101/NestedMAML/blob/main/poster_NestedMAML.jpeg"
+                      target="_blank"                
+                      class="showcase_a"
+                  >
+                    <button
+                      type="button"
+                      class="btn btn-outline-secondary btn-sm"
+                      style="
+                        --bs-btn-padding-y: 0.1rem;
+                        --bs-btn-padding-x: 0.4rem;
+                        --bs-btn-font-size: 0.75rem;
+                      "
+                    >
+                      Poster
+                    </button>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- PROFESSIONAL EXPERIENCE -->
+    <div class="container-fluid">
+        <div class="row">
+          <div class="col-lg-1"></div>
+          <div class="col-lg-10 col-sm-12">
+            <h3 class="mt-5 mb-4">Professional Experience</h3>
+            <div class="accordion" id="accordionExample">
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button
+                    class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapseZero"
+                    aria-expanded="false"
+                    aria-controls="collapseZero"
+                  >
+                  <div class="container-fluid">
+                      <div class="row align-items-center">
+                      <div class="col-3"><img src="images/meta.png" alt="Logo" class="logo-img" style="max-width: 85px"></div>
+                      <div class="col-6">
+                          <strong>Research Scientist Intern</strong> @ Meta AI - Ads AI/ML Foundation 
+                      </div>
+                      <div class="work-date col-3 text-end">May – Aug 2024</div>
+                      </div>
+                  </div>
+                  </button>
+                </h2>
+                <div
+                  id="collapseZero"
+                  class="accordion-collapse collapse"
+                  data-bs-parent="#accordionExample"
+                >
+                  <div class="accordion-body">
+                    <strong>Sunnyvale, CA</strong> 
+                    <ul>
+                      <li>
+                        Worked on the Knowledge Transfer within Foundation Models, improving the knowledge transfer ratio from 5% to 27%, and further to 40%.
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+                <div class="accordion-item">
+                  <h2 class="accordion-header">
+                    <button
+                      class="accordion-button collapsed"
+                      type="button"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#collapseOne"
+                      aria-expanded="false"
+                      aria-controls="collapseOne"
+                    >
+                    <div class="container-fluid">
+                        <div class="row align-items-center">
+                            <div class="col-3">
+                                <img src="images/bosch.png" alt="Logo" class="logo-img" style="max-width: 90px;">
+                            </div>
+                            <div class="col-6">
+                                <strong>Research Intern</strong> @ Bosch Research, Bosch Center for AI
+                            </div>
+                            <div class="work-date col-3 text-end">
+                                May – Aug 2023
+                            </div>
+                        </div>
+                    </div>
+                    </button>
+                  </h2>
+                  <div
+                    id="collapseOne"
+                    class="accordion-collapse collapse"
+                    data-bs-parent="#accordionExample"
+                  >
+                    <div class="accordion-body">
+                      <strong>Sunnyvale, CA</strong>
+                      <ul>
+                        <li>
+                          Developed and optimized efficient training and inference methods,
+                          such as parameter-efficient fine-tuning and sparsity techniques for
+                          Multimodal Foundation Models, like CLIP.
+                        </li>
+                        <li>
+                          Enhanced capabilities in Zero-Shot Out-Of-Distribution (OOD)
+                          detection on seven ID datasets and four OOD datasets.
+                        </li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+                <div class="accordion-item">
+                  <h2 class="accordion-header">
+                    <button
+                      class="accordion-button collapsed"
+                      type="button"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#collapseTwo"
+                      aria-expanded="false"
+                      aria-controls="collapseTwo"
+                    >
+                    <div class="container-fluid">
+                        <div class="row align-items-center">
+                        <div class="col-3"><img src="images/meta.png" alt="Logo" class="logo-img" style="max-width: 85px"></div>
+                        <div class="col-6">
+                            <strong>Research Intern</strong> @ Meta AI - Modeling Foundation
+                        </div>
+                        <div class="work-date col-3 text-end">May – Aug 2022</div>
+                        </div>
+                    </div>
+                    </button>
+                  </h2>
+                  <div
+                    id="collapseTwo"
+                    class="accordion-collapse collapse"
+                    data-bs-parent="#accordionExample"
+                  >
+                    <div class="accordion-body">
+                      <strong>Menlo Park, CA</strong> 
+                      <ul>
+                        <li>
+                          Worked with cross-functional teams: AI Platform, AI Infra, and Ads
+                          Ranking, to enhance Ads recommendation/ranking systems.
+                        </li>
+                        <li>
+                          Innovative use of pre-trained models in Recurring Transfer Learning.
+                        </li>
+                        <li>
+                          Researched and implemented an advanced Multimodal Recurring Transfer
+                          Learning framework: Table Fusion.
+                        </li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+                <div class="accordion-item">
+                  <h2 class="accordion-header">
+                    <button
+                      class="accordion-button collapsed"
+                      type="button"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#collapseThree"
+                      aria-expanded="false"
+                      aria-controls="collapseThree"
+                    >
+                        <div class="container-fluid">
+                            <div class="row align-items-center">
+                                <div class="col-3">
+                                    <img src="images/vistra.png" alt="Logo" class="logo-img" style="max-width: 85px">
+                                </div>
+                            
+                                <div class="col-6">
+                                    <strong>Machine Learning Research Assistant</strong> @ Vistra Corp.
+                                </div>
+                                <div class="work-date col-3 text-end">
+                                    Mar – Aug 2020
+                                </div>
+                            </div>
+                        </div>
+                    </button>
+                  </h2>
+                  <div
+                    id="collapseThree"
+                    class="accordion-collapse collapse"
+                    data-bs-parent="#accordionExample"
+                  >
+                    <div class="accordion-body">
+                      <strong>Irving, TX</strong> 
+                      <ul>
+                        <li>
+                          Collaborated with scientists on applying machine learning approaches
+                          in sequential power forecasting.
+                        </li>
+                        <li>
+                          Refined Gradient Boosting Model (lightGBM, etc.) for time-series
+                          forecasting, e.g., load, wind, and solar power of quantile
+                          regression in the energy market.
+                        </li>
+                        <li>Achieved comparable performance with established models.</li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                      <button
+                        class="accordion-button collapsed"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#collapseFour"
+                        aria-expanded="false"
+                        aria-controls="collapseFour"
+                      >
+                        <div class="container-fluid">
+                            <div class="row align-items-center">
+                                <div class="col-3"></div>
+                                <div class="col-6">
+                                    <strong>Algorithm Engineer</strong> @ Intelligent Computing Center, Hylanda Info.Tech
+                                </div>
+                                <div class="work-date col-3 text-end">
+                                    May 2014 – Dec 2015
+                                </div>
+                            </div>
+                        </div>
+                    </button>
+                    </h2>
+                    <div
+                      id="collapseFour"
+                      class="accordion-collapse collapse"
+                      data-bs-parent="#accordionExample"
+                    >
+                      <div class="accordion-body">
+                        <strong>Beijing, China</strong> 
+                        <ul>
+                          <li>
+                            Developed and deployed deep learning algorithms (AlexNet on Caffe framework) to recognize different webpage
+                            blocks (83% accuracy), and LSTM for the application of part of speech tagger and sentiment analysis.
+                          </li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+
+              </div>
+          </div>
+
+
+          <!-- HONORS & AWARDS -->
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-lg-1"></div>
+            <div class="col-lg-10 col-sm-12">
+                <h3 class="mt-5">Honors & Awards</h3>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-md-1"></div>
+            <div class="col-md-10">
+                <ul>
+                    <li>
+                        <span class="honor-year">2022</span>
+                        Travel Award, Conference on Neural Information Processing Systems (NeurIPS)
+                    </li>
+                    <li>
+                        <span class="honor-year">2022</span>
+                        Participation Grant, International Conference on Machine Learning (ICML)
+                        
+                    </li>
+                    <li>
+                        <span class="honor-year">2021</span>
+                        <a href="https://engineering.utdallas.edu/news/archive/2021-summer/jonsson-school-honors-outstanding-staff-and-faculty-at-virtual-awards-ceremony/"
+                            target="_blank"
+                            style="text-decoration: none;">
+                            Outstanding Teaching Assistant Award, The University of Texas at Dallas
+                        </a>
+                        
+                    </li>
+                    <li>
+                        Qiuqi Graduate Scholarship (1/600), Beijing Jiaotong University
+                        
+                    </li>
+                    <li>
+                        National Scholarship for Encouragement, Ministry of Education China
+                        
+                    </li>
+                    <li>
+                        Excellent Student Award (5%), Beijing University of Chemical Technology
+                        
+                    </li>
+                    <li>
+                        People’s Scholarship, Beijing University of Chemical Technology
+                        
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Teaching Experience -->
+    <div class="container-fluid">
+      <div class="row">
+          <div class="col-lg-1"></div>
+          <div class="col-lg-10 col-sm-12">
+              <h3 class="mt-5">Teaching Experience</h3>
+          </div>
+      </div>
+      <div class="row">
+          <div class="col-md-1"></div>
+          <div class="col-lg-8 col-md-10 col-sm-12 mb-2">
+              <ul>
+                <li>CS6375 Machine Learning (Spring'19, '21, Fall'18, '19, '21)</li>
+                <li>CS6364 Artificial Intelligence (Fall'20)</li>
+                <li>CS5343 Data Structure and Algorithms (Java) (Fall'20)</li>
+              </ul>
+          </div>
+      </div>
+  </div>
+
+
+    <!-- Service -->
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-lg-1"></div>
+            <div class="col-lg-10 col-sm-12">
+                <h3 class="mt-5">Academic Services</h3>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-md-1"></div>
+            <div class="col-lg-8 col-md-10 col-sm-12 mb-2">
+                <h5>Program Committee (PC) member/Reviewer</h5>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-md-1"></div>
+            <div class="col-md-10 col-sm-12">
+                <p><Strong>Conference</strong>: ICLR '24-'25, ICML '22-'24, NeurIPS '21-'23, CVPR '24-'25, AAAI '23-'24, KDD '20-'24, SDM '22, AISTATS '21, UAI '21, AutoML '21</p>
+            </div>
+        </div>
+        <div class="row mb-5">
+            <div class="col-md-1"></div>
+            <div class="col-md-10 col-sm-12">
+                <p><Strong>Journal</strong>: Transactions on Pattern Analysis and Machine Intelligence (TPAMI), Transactions on Knowledge Discovery from Data (TKDD), Big Data Research</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- footer -->
+    <div class="container-fluid">
+      <div class="row">
+        <div class="text-center p-3 align-items-center d-flex justify-content-center m-0 p-0" style="background-color: rgba(0, 0, 0, 0.05); width: 100%;">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-calendar-check" viewBox="0 0 16 16">
+            <path d="M10.854 7.146a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708 0l-1.5-1.5a.5.5 0 1 1 .708-.708L7.5 9.793l2.646-2.647a.5.5 0 0 1 .708 0"/>
+            <path d="M3.5 0a.5.5 0 0 1 .5.5V1h8V.5a.5.5 0 0 1 1 0V1h1a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2h1V.5a.5.5 0 0 1 .5-.5M1 4v10a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V4z"/>
+          </svg>
+          <small style="margin-left: 15px;">Last updated on Feb 18 2024</small>
+        </div>
+      </div>
+
+    </div>
+    
+
+    
+    <script src="script.js"></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL"
+      crossorigin="anonymous"
+    ></script>
+
+
+  </body>
+</html>
